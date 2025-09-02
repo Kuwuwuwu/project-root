@@ -1,0 +1,19 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 2em;
+    background: #f0f4f8;
+    color: #333;
+}
+
+h1 {
+    color: #0066cc;
+}
+
+a {
+    color: #004499;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
